@@ -1,0 +1,405 @@
+.site.home {
+  --purple: #5843d7;
+  color: #191838;
+  font:
+    550 15px "Manrope Variable",
+    sans-serif;
+}
+.home .brand {
+  font-weight: 850;
+  letter-spacing: -1.5px;
+  font-size: 29px;
+}
+.home .links,
+.home .accountLink {
+  font-size: 14px;
+  font-weight: 680;
+}
+.home .top {
+  height: 78px;
+}
+.home .wash {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 83% 80%, #ffd9bf 0, transparent 43%),
+    linear-gradient(115deg, #fffaf4 5%, #faf8ff 42%, #dddfff);
+}
+.home .hero {
+  position: relative;
+  padding: 48px 0 62px;
+}
+.hills {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 52%;
+}
+.home .pitch h1 {
+  font-size: clamp(46px, 5.65vw, 81px);
+  line-height: 1.01;
+  letter-spacing: -0.064em;
+  font-weight: 800;
+  margin: 0 0 25px;
+  color: #191838;
+}
+.home .pitch em {
+  font:
+    italic 400 1.34em/0.98 "Instrument Serif",
+    Georgia,
+    serif;
+  letter-spacing: -0.038em;
+  color: #5943d8;
+}
+.home .pitch p {
+  font-size: clamp(16px, 1.28vw, 19px);
+  line-height: 1.6;
+  max-width: min(84%, 460px);
+  color: #51516c;
+}
+.home .buttons {
+  margin: 29px 0 23px;
+}
+.home .cta,
+.home .secondary {
+  border-radius: 14px;
+  font-weight: 750;
+  transition:
+    transform 0.22s,
+    box-shadow 0.22s;
+}
+.home .cta {
+  background: linear-gradient(115deg, #6b4df3, #5035d5);
+  box-shadow: 0 5px 14px #4524b627;
+}
+.home .secondary {
+  background: #ffffffcf;
+}
+.home .cta:hover,
+.home .secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px #3e2f9329;
+}
+.home .perks {
+  font-size: 13px;
+  color: #494962;
+  font-weight: 650;
+}
+.home .perks svg {
+  color: #137b67;
+}
+.sun {
+  position: absolute;
+  width: 84%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(165deg, #fff6db, #ffcb9f 70%);
+  box-shadow: 0 0 95px #ffe4c6;
+}
+.home .tilt,
+.behind {
+  width: 63%;
+  border-radius: 11px;
+  transform: rotate(5deg);
+  box-shadow: 0 24px 44px #3027702b;
+}
+.behind {
+  position: absolute;
+  aspect-ratio: 794/1122;
+  background: linear-gradient(115deg, #f8f6ff, #c6bcff);
+  transform: rotate(-8deg) translateX(-4%);
+  border: 1px solid #fff;
+}
+.home .tilt {
+  position: relative;
+  background: white;
+}
+.flight {
+  position: absolute;
+  width: 39%;
+  left: -20%;
+  top: 0;
+  transform: rotate(-7deg);
+  pointer-events: none;
+}
+.flight svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.home .float {
+  font-size: 14px;
+  font-weight: 750;
+  box-shadow: 0 10px 30px #251e6026;
+  border: 1px solid #ffffffae;
+}
+.home .pdf {
+  right: -2%;
+  top: 21%;
+}
+.home .palette {
+  bottom: 24%;
+  left: 0;
+}
+.switcher {
+  right: 6%;
+  bottom: 6%;
+  padding: 6px 8px;
+  gap: 5px;
+}
+.switcher span {
+  min-width: 70px;
+  text-align: center;
+}
+.switcher button {
+  background: #f1eeff;
+  color: #5943d8;
+  padding: 7px;
+  border-radius: 10px;
+}
+.switcher button:hover {
+  background: #dfd9ff;
+}
+.home .showcase {
+  padding-top: 50px;
+}
+.home h2 {
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  color: #1b193a;
+}
+.home .tiles h3 {
+  font-weight: 780;
+}
+.home .tiles small {
+  font-size: 12px;
+  vertical-align: middle;
+  font-weight: 650;
+}
+.home .thumb {
+  border: 1px solid #25204b09;
+}
+.home .thumb .sheet {
+  border-radius: 6px;
+}
+.home .thumb:hover .sheet {
+  transform: translateY(-9px) rotate(-1deg);
+}
+.home .tiles .line a,
+.home .showcase > .line a {
+  font-weight: 750;
+}
+.home #how {
+  background: linear-gradient(125deg, #211c51, #383079);
+  color: white;
+}
+.home #how h2,
+.home #how h3 {
+  color: white;
+}
+.home #how p {
+  color: #e0dcff;
+}
+.home #how svg {
+  color: #ffcd9d;
+}
+@keyframes folio-rise {
+  from {
+    opacity: 0;
+    translate: 0 15px;
+  }
+}
+@keyframes folio-drift {
+  50% {
+    translate: 0 -6px;
+  }
+}
+@keyframes folio-launch {
+  from {
+    translate: -75px 55px;
+    opacity: 0;
+  }
+}
+@keyframes folio-turn {
+  from {
+    opacity: 0.25;
+    transform: translateX(8%);
+  }
+}
+@keyframes folio-trace {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home .pitch > * {
+    animation: folio-rise 0.58s backwards;
+  }
+  .home .pitch p {
+    animation-delay: 0.09s;
+  }
+  .home .buttons {
+    animation-delay: 0.16s;
+  }
+  .home .perks {
+    animation-delay: 0.22s;
+  }
+  .home .art {
+    animation: folio-rise 0.75s backwards;
+  }
+  .home .airplane {
+    animation: folio-launch 0.9s 0.16s backwards;
+  }
+  .home .trail {
+    animation: folio-trace 3s linear infinite;
+  }
+  .home .pdf,
+  .home .palette {
+    animation: folio-drift 5s ease-in-out infinite;
+  }
+  .home .palette {
+    animation-delay: -2.5s;
+  }
+  .home .swap {
+    animation: folio-turn 0.38s ease-out;
+  }
+  .home .thumb > .previewLabel {
+    transition: opacity 0.2s;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home * {
+    transition: none !important;
+  }
+  .home .thumb:hover .sheet,
+  .home .cta:hover,
+  .home .secondary:hover {
+    transform: none;
+  }
+}
+@media (max-width: 1100px) {
+  .home .buttons a {
+    padding-inline: 14px;
+    font-size: 14px;
+  }
+  .flight {
+    width: 30%;
+    left: -12%;
+  }
+}
+@media (max-width: 900px) {
+  .home .hero {
+    padding: 44px 0 34px;
+    gap: 24px;
+  }
+  .home .pitch h1 {
+    font-size: clamp(40px, 10.6vw, 68px);
+  }
+  .home .pitch p {
+    max-width: 460px;
+  }
+  .home .hills {
+    height: 28%;
+  }
+  .flight {
+    width: 29%;
+    left: 0;
+    top: -3%;
+  }
+  .home .sun {
+    width: 91%;
+  }
+  .home .showcase {
+    padding-top: 33px;
+  }
+}
+@media (max-width: 690px) {
+  .home .top {
+    height: auto;
+  }
+  .home .brand {
+    font-size: 23px;
+  }
+  .home .links {
+    font-size: 13px;
+    gap: 22px;
+  }
+  .home .accountLink {
+    font-size: 12px;
+  }
+  .home .hero {
+    padding-top: 34px;
+  }
+  .home .pitch h1 {
+    margin-bottom: 16px;
+    font-size: 11.6vw;
+  }
+  .home .pitch p {
+    font-size: 15px;
+  }
+  .home .buttons {
+    margin: 20px 0 15px;
+  }
+  .home .buttons a {
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+  .home .perks {
+    font-size: 11px;
+    margin-bottom: 13px;
+  }
+  .home .palette {
+    left: -11%;
+  }
+  .home .pdf {
+    right: -9%;
+  }
+  .home .switcher {
+    right: -4%;
+    bottom: 2%;
+  }
+  .home .showcase h2 {
+    font-size: clamp(18px, 5vw, 23px);
+  }
+  .home .showcase > .line a {
+    font-size: 11px;
+  }
+}
+.site.home .perks {
+  gap: 16px;
+  font-size: 13px;
+}
+.home .perks span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+@media (max-width: 690px) {
+  .site.home .perks {
+    gap: 8px;
+    font-size: clamp(9px, 2.75vw, 12px);
+  }
+  .home .perks span {
+    gap: 2px;
+  }
+  .home .perks svg {
+    width: 13px;
+  }
+}
+@media (min-width: 691px) and (max-width: 1120px), (max-width: 365px) {
+  .home .tiles .line {
+    align-items: baseline;
+    gap: 4px;
+  }
+  .home .tiles .line a {
+    white-space: nowrap;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .home .tiles small {
+    display: block;
+    width: fit-content;
+    margin: 6px 0 0;
+  }
+}

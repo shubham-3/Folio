@@ -1,0 +1,356 @@
+:focus-visible {
+  outline: 3px solid #7864e0;
+  outline-offset: 2px;
+}
+.workspace {
+  min-height: 100vh;
+  padding: 30px max(5%, (100vw - 1120px)/2);
+  background: #f7f7fc;
+  font:
+    15px Inter,
+    Arial,
+    sans-serif;
+}
+.workspace h1 {
+  font-size: 36px;
+}
+.workspace a:not(.brand),
+.backups a {
+  color: #5637ca;
+  font-weight: 600;
+}
+.workspace .brand {
+  display: inline-flex;
+  align-items: center;
+  border: none;
+}
+.workspace p,
+.panel p {
+  color: #565973;
+  line-height: 1.6;
+}
+.workspace .primary {
+  margin: 0;
+}
+.panel {
+  border: 1px solid #e3e3eb;
+  border-radius: 16px;
+  background: white;
+  padding: 20px;
+}
+.account {
+  max-width: 450px;
+  margin: 10vh auto;
+}
+.library {
+  display: grid;
+  margin: 28px 0;
+}
+.mini {
+  background: #efedfc;
+  overflow: hidden;
+  height: 210px;
+  padding: 18px 10% 0;
+  display: flex;
+  justify-content: center;
+}
+.mini > svg {
+  height: 70px;
+  width: 70px;
+  margin: auto;
+}
+.workspace input[hidden] {
+  display: none;
+}
+.library .sheet,
+.site .sheet {
+  pointer-events: none;
+}
+.sheet .paper {
+  margin: 0;
+}
+.editLine {
+  padding: 0;
+  background: transparent;
+  border-radius: 2px;
+  white-space: pre;
+  display: block;
+  text-align: left;
+}
+.editLine:hover {
+  background: #6845e817;
+  outline: 1px dashed #6845e8;
+}
+.pageCount {
+  text-align: center;
+  margin: 14px 0 28px;
+  color: #565973;
+}
+.toolbar {
+  position: sticky;
+  top: 12px;
+  z-index: 2;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 5px 15px #22204e12;
+  padding: 4px;
+  width: fit-content !important;
+  max-width: 100%;
+  gap: 6px;
+}
+.toolbar div,
+.toolbar > button {
+  border: 0;
+  box-shadow: none;
+}
+.backups {
+  margin-top: 16px;
+  font-size: 13px;
+}
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dadce5;
+  border-radius: 8px;
+  background: white;
+  color: inherit;
+  margin-top: 8px;
+}
+input[type="color"] {
+  height: 42px;
+  padding: 3px;
+}
+.card[draggable] .heading {
+  cursor: grab;
+}
+.fields .line button {
+  font-size: 12px;
+}
+.site .hero {
+  padding: 32px 0;
+}
+.site .showcase {
+  padding-top: 36px;
+}
+.site .perks {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+.site .thumb > .previewLabel {
+  top: 50%;
+  bottom: auto;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+.thumb:hover:after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: #201f4022;
+}
+.site .filters {
+  margin-top: 20px;
+}
+@media screen and (max-width: 900px) {
+  .mobile {
+    display: flex;
+    background: white;
+    padding: 4px;
+    border-radius: 12px;
+  }
+  nav .actions .primary {
+    padding: 10px;
+    font-size: 12px;
+  }
+  nav .actions svg {
+    width: 14px;
+  }
+  nav .actions button {
+    padding-inline: 6px;
+  }
+  .tabs {
+    padding-inline: 4px;
+  }
+  .tabs button {
+    padding-inline: 6px;
+  }
+  nav .brand {
+    font-size: 0;
+    gap: 0;
+  }
+}
+@media print {
+  .pageCount,
+  .toolbar {
+    display: none !important;
+  }
+  .paper {
+    break-after: page;
+  }
+  .paper:last-of-type {
+    break-after: auto;
+  }
+  .editLine {
+    outline: none !important;
+  }
+  * {
+    print-color-adjust: exact;
+  }
+}
+.sheet .paper,
+.sheet .editLine {
+  pointer-events: none;
+}
+.sheet .pageCount {
+  display: none;
+}
+.mini .sheet {
+  display: block;
+}
+.site .thumb .sheet {
+  position: relative;
+}
+.workspace .library {
+  display: grid;
+}
+.editLine {
+  background: transparent;
+  cursor: pointer;
+}
+.sheet .editLine {
+  cursor: inherit;
+}
+.steps {
+  display: flex;
+  gap: 8px;
+  overflow: auto;
+  flex: none;
+  padding: 14px 6% 6px;
+}
+.steps button {
+  font-size: 12px;
+  flex: 1;
+  min-width: 28px;
+  height: 29px;
+  border-radius: 8px;
+  background: #f3f2fa;
+  color: #5544ab;
+}
+.steps button[aria-current] {
+  background: #6341da;
+  color: white;
+}
+.steps + .scroll {
+  padding-top: 12px;
+}
+.format {
+  display: flex;
+  gap: 4px;
+  margin-top: 8px;
+}
+.format button {
+  border: 1px solid #dedee8;
+  font-size: 12px;
+  padding: 4px 10px;
+}
+.format [aria-pressed="true"] {
+  background: #e8e1ff;
+}
+.next {
+  margin-top: 16px;
+  color: #5937d1;
+  font-weight: 600;
+  background: #f0edff;
+  width: 100%;
+}
+.workspace .mini .sheet {
+  flex-shrink: 0;
+}
+.site .sheet {
+  white-space: normal;
+}
+.site .thumb {
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  .mobile {
+    z-index: 4;
+  }
+  .steps {
+    padding-top: 8px;
+  }
+  .saved {
+    display: none;
+  }
+  .tabs button {
+    padding-block: 13px;
+  }
+  .toolbar {
+    top: 6px;
+  }
+}
+.accountActions,
+.profileHead {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.accountLink {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.profileHead span {
+  display: grid;
+  place-items: center;
+  background: #eee9ff;
+  color: #5937c9;
+  font-weight: 700;
+  font-size: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+}
+.profileHead h1 {
+  margin: 0;
+  font-size: 30px;
+}
+.profilePanel input[readonly] {
+  background: #f5f5fa;
+}
+.profilePanel [role="status"] {
+  min-height: 22px;
+}
+@media (max-width: 850px) {
+  .top .links {
+    gap: 14px;
+  }
+  .accountActions {
+    gap: 12px;
+  }
+  .top .cta {
+    padding-inline: 10px;
+  }
+  .site .accountLink {
+    font-size: 13px;
+    gap: 4px;
+  }
+}
+@media (max-width: 480px) {
+  .top .cta svg,
+  .top .accountLink svg {
+    display: none;
+  }
+  .top .accountActions {
+    gap: 10px;
+  }
+  .site .top {
+    width: 94%;
+    gap: 8px 4px;
+  }
+  .top .cta {
+    font-size: 12px;
+  }
+  .top .brand {
+    font-size: 20px;
+  }
+}

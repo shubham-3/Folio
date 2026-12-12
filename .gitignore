@@ -1,0 +1,33 @@
+# Dependencies and generated files
+node_modules/
+build/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+.npm/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.codex/
+.mcp.json
+.netlify/
+.vercel/
+supabase/.temp/
+supabase/.branches/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
